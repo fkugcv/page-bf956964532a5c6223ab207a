@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "43e8bb63f866bb09632fcfc3",
+  "owner": "fkugcv",
+  "repo": "page-bf956964532a5c6223ab207a",
+  "title": "零北",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "bf956964532a5c6223ab207a",
+      "a": "零北",
+      "b": "2027官方最新地址导航",
+      "entity": "零北",
+      "brand": "零北",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fe1dbad0fbf7563570e810c2b747de2b2997157721c412a76e34e09c2add1cea",
+      "content": {
+        "primary_entity": "零北",
+        "keyword1": "零北",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_TITLE": "按设备挑客户端",
+          "AI_CLIENTS_INTRO": "零北在手机、桌面与路由器上均可使用，按系统挑对应客户端再导入订阅即可。",
+          "AI_CLOSING_TITLE": "选好套餐再出发",
+          "AI_CLOSING_TEXT": "按设备数量与月流量挑一档零北套餐，复制订阅到客户端就能开始。",
+          "AI_DESCRIPTION": "，零北提供基础版、旗舰版与团队版三档选择，月付 ¥15 起，年付更省，按设备数量与流量需求挑一档即可。",
+          "AI_FEATURES_TITLE": "零北的实用特点",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量到订阅周期，三点帮你快速判断哪档合适。",
+          "AI_FEATURE_TITLE_1": "按需求选档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按使用强度匹配。",
+          "AI_FEATURE_TITLE_2": "设备数量分级",
+          "AI_FEATURE_TEXT_2": "3 台、5 台、20 台三档在线设备数，多设备家庭或团队按需选择。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "月付随时调整，年付 ¥150 起更省，长期使用可优先考虑年付。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_GUIDE_INTRO": "先定套餐，再核对适配，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "根据常用设备数与月流量，在三档零北套餐中挑出合适的一档。",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端是否匹配所选线路，再决定订阅周期。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅链接，保存在设备上即可日常使用。",
+          "AI_HERO_SUBTITLE": "多设备也能顺畅使用",
+          "AI_HERO_INTRO": "零北提供基础版、旗舰版与团队版三档加速套餐，覆盖 3 到 20 台设备，月付与年付灵活切换，适合手机、电脑与路由器多端使用。",
+          "AI_HIGHLIGHT_1": "三档套餐按需选",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "多设备在线支持",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按流量与设备数选档。",
+          "AI_VISUAL_TITLE": "零北加速套餐",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "零北套餐可以随时更换吗？",
+          "AI_FAQ_ANSWER_1": "不同档位对应不同流量与设备数，可在当前周期结束后按需求重新选择基础版、旗舰版或团队版，具体调整方式以订阅管理页说明为准。",
+          "AI_FAQ_QUESTION_2": "一台账号能同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。超出数量可能影响连接，按实际设备数选择档位更稳妥。",
+          "AI_FAQ_QUESTION_3": "年付相比月付有哪些不同？",
+          "AI_FAQ_ANSWER_3": "年付价格更低，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，适合长期稳定使用的用户，权益与对应月付档位一致。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_4": "IPLC 专线针对延迟敏感场景做了优化，适合网络游戏、实时语音与高码率流媒体播放，比普通线路在稳定性上更有针对性。",
+          "AI_FAQ_QUESTION_5": "订阅链接如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "获取订阅地址后，在所属客户端的订阅或配置管理入口粘贴并更新即可。不同客户端操作路径不同，建议参照对应客户端文档进行导入。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fenzhixiang.com",
+    "host": "fenzhixiang.com"
+  },
+  "file_hashes": {
+    "index.html": "76d3c4d4b19892ed7889dde12637f151bf2ce566472825ffde1241022ab5aa17",
+    "sitemap.xml": "a32a1294c107d01d171747df3a337bc585da66bb079da9457e1c27023d5acbea",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ec1470ef5127cf0e4c3ae4f5f371ff748bf34693378f819b90a1e1a2a437b5e7",
+    "robots.txt": "0ade8065ab131a3f0d8aa8bf8b5edb0f53259920ac14f6eb50c98ec2efdc39f0",
+    "f73324d06795848d8000bb647a474c57.txt": "2dd8a294090e83f195f0c6a22b64be89f7fa7acc6ef131fec582d873f75352cb"
+  },
+  "revision": "a31413c3a6e011e8538607f6e0d0a3bf7924d442d6769dd0957d99b97412e844"
+}

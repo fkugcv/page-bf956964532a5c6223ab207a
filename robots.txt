@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fenzhixiang.com/sitemap.xml
